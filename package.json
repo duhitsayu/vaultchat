@@ -1,0 +1,16 @@
+{
+  "name": "vaultchat",
+  "version": "1.0.0",
+  "description": "Cloud-ready private chat application with rooms and media sharing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "multer": "^1.4.5-lts.1",
+    "socket.io": "^4.7.5",
+    "uuid": "^9.0.1"
+  }
+}
